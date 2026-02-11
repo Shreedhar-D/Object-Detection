@@ -82,7 +82,8 @@ Object-Detection/
    print(torch.cuda.get_device_name(0))
    ```
 
-6. ** How to Run **
+## How to Run
+
 ### 1. Webcam Detection
 python detect.py
 
@@ -91,3 +92,4 @@ python image_detect.py
 
 ### 3. Video Detection
 python video_detect.py
+
