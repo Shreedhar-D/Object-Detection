@@ -8,4 +8,3 @@ runs/
 __pycache__/
 *.pyc
 
-# hide analysis file
